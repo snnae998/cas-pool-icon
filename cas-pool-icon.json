@@ -1,0 +1,10 @@
+{
+  "name": "片池",
+  "description": "片池 CAS Pool 图标",
+  "icons": [
+    {
+      "name": "caspool",
+      "url": "https://raw.githubusercontent.com/snnae998/cas-pool-icon/main/caspool.png"
+    }
+  ]
+}
