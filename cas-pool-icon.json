@@ -4,7 +4,7 @@
   "icons": [
     {
       "name": "caspool",
-      "url": "https://raw.githubusercontent.com/snnae998/cas-pool-icon/main/icon/caspool2.png"
+      "url": "https://cdn.jsdelivr.net/gh/snnae998/cas-pool-icon@main/icon/caspool2.png"
     }
   ]
 }
